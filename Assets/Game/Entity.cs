@@ -1,6 +1,6 @@
 using System;
 using System.Collections.Generic;
-using System.Threading.Tasks;
+using Cysharp.Threading.Tasks;
 using UniRx;
 using UnityEngine;
 
@@ -16,7 +16,7 @@ namespace Game
             public IObservable<Unit> OnStep;
             public IObservable<KeyCode> MoveFigure;
             public IObservable<Unit> RotateFigure;
-            public Func<Task> GameOver;
+            public Func<UniTask> GameOver;
             public Action SetNormalTickDuration;
         }
 

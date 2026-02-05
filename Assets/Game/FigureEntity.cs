@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
-using System.Threading.Tasks;
+using Cysharp.Threading.Tasks;
 using UniRx;
 using UnityEngine;
 using Random = UnityEngine.Random;
@@ -20,7 +20,7 @@ namespace Game
             public IObservable<Unit> RotateFigure;
             public Vector2Int FigureStartPosition;
             public ReactiveCommand<List<GameObject>> SettleFigure;
-            public Func<Task> GameOver;
+            public Func<UniTask> GameOver;
         }
 
         private Ctx _ctx;

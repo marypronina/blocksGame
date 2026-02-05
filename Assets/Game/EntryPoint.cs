@@ -1,8 +1,8 @@
-using System.Collections;
 using UnityEngine;
 using UniRx;
 using TMPro;
-using System.Threading.Tasks;
+using System.Collections;
+using Cysharp.Threading.Tasks;
 
 namespace Game
 {
@@ -63,12 +63,12 @@ namespace Game
             _tickDuration = _normalTickDuration;
         }
 
-        private async Task GameOver()
+        private async UniTask GameOver()
         {
             StopAllCoroutines();
             _gameOverText.enabled = true;
             _gameOverText.gameObject.SetActive(true);
-            await Task.Delay(5000);
+            await UniTask.Delay(5000);
             _gameOverText.gameObject.SetActive(false);
             this.enabled = false;
             this.enabled = true;
